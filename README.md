@@ -15,6 +15,8 @@ This portfolio is a window into my current work and how I lead it. It is not a d
 
 [My delivery and assurance approach](leadership/delivery-framework.md)
 
-[LinkedIn](https://www.linkedin.com/in/pmonize/) · [Professional website](https://patrickmonize.com/)
+## Professional contact
+
+[LinkedIn](https://www.linkedin.com/in/pmonize/) · [Professional website](https://patrickmonize.com/) · [pmonize.enuvia@gmail.com](mailto:pmonize.enuvia@gmail.com)
 
 Selected summaries of current work. Internal implementation details, source code, confidential records and personal data are excluded. Milestones are distinguished from proposed capabilities and production certification.
